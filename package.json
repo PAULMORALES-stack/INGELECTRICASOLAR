@@ -1,0 +1,13 @@
+{
+  "name": "calcsolar-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dimensionamiento y cotización de sistemas solares fotovoltaicos para Colombia (PWA).",
+  "scripts": {
+    "start": "python3 -m http.server 8765",
+    "test": "node tests/motor.test.js && node tests/e2e.test.js && node tests/aleatorio.test.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.47.0"
+  }
+}
