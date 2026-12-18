@@ -1,4 +1,4 @@
-// Plataforma local de CalcSolar PRO como app independiente.
+// Plataforma local de la Calculadora IngEléctrica Solar PRO como app independiente.
 // Dentro de claude.ai la página recibe estas funciones de Claude (window.claude); aquí se implementan
 // en el propio dispositivo para que la app funcione sola y sin internet.
 // shortcut: los datos viven en este dispositivo (localStorage); el paso 2 los pasa a un servidor con cuentas.

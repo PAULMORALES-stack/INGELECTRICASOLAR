@@ -1,5 +1,5 @@
 // Funcionamiento sin internet: la app se guarda en el dispositivo y se actualiza en segundo plano.
-const VERSION="calcsolar-v2";
+const VERSION="calcsolar-v3";   // subir al cambiar archivos de la app
 const APP=["./","./index.html","./plataforma.js","./vendor/jspdf.umd.min.js","./manifest.webmanifest",
   "./icons/icon-192.png","./icons/icon-512.png","./icons/apple-touch-icon.png"];
 self.addEventListener("install",e=>{ e.waitUntil(caches.open(VERSION).then(c=>c.addAll(APP)).then(()=>self.skipWaiting())); });

@@ -1,4 +1,4 @@
-# CalcSolar PRO
+# Calculadora IngEléctrica Solar PRO
 
 App web instalable (PWA) para dimensionar y cotizar sistemas solares fotovoltaicos en Colombia: on-grid, híbridos y aislados (off-grid). Hecha para IngEléctrica Solar.
 

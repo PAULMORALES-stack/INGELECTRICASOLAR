@@ -1,6 +1,6 @@
 {
-  "name": "CalcSolar PRO",
-  "short_name": "CalcSolar",
+  "name": "Calculadora IngEléctrica Solar PRO",
+  "short_name": "IngEléctrica PRO",
   "description": "Dimensionamiento y cotización de sistemas solares fotovoltaicos para Colombia.",
   "lang": "es-CO",
   "start_url": "./",
