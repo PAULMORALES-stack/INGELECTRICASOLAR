@@ -104,7 +104,7 @@ p{margin:0}
 @media (min-width:980px){.combo{grid-column:span 2;grid-template-columns:1fr 1fr}.combo img{aspect-ratio:auto;min-height:0}}
 
 /* obras realizadas */
-.obras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.obras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .obras figure{margin:0}
 .obras img{display:block;width:100%;height:auto;border-radius:var(--r)}
 .obras figcaption{margin-top:10px;color:var(--ink-2);font-size:.9375rem;line-height:1.45}
