@@ -107,6 +107,7 @@ p{margin:0}
 .obras figure{margin:0}
 .obras img{display:block;width:100%;height:auto;border-radius:var(--r)}
 .obras figcaption{margin-top:10px;color:var(--ink-2);font-size:.9375rem;line-height:1.45}
+.obras figcaption strong{display:block;color:var(--head)}
 @media (max-width:760px){.obras{grid-template-columns:minmax(0,1fr)}}
 
 /* process */
