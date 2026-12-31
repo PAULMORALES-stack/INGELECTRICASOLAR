@@ -21,14 +21,16 @@ robots.txt  sitemap.xml  .well-known/security.txt  .nojekyll
 
 - [ ] Leer `privacidad.html` y `terminos.html` y confirmar que describen lo que la empresa hace. Lo ideal es que los revise un abogado.
 - [ ] Confirmar que las fotos de `img/` son de obras de la empresa y que hay permiso del dueño del inmueble para publicarlas.
-- [ ] Confirmar que el dominio `ingelectricasolar.com.co` está registrado a nombre de la empresa. Aparece en la política, el `sitemap.xml`, `robots.txt` y las etiquetas `canonical`.
+- [ ] Al comprar el dominio, reemplazar `paulmorales-stack.github.io/INGELECTRICASOLAR` por el dominio nuevo en los `.html`, `sitemap.xml`, `robots.txt` y `.well-known/security.txt`. No anunciar un dominio antes de que esté registrado a nombre de la empresa: otra persona podría comprarlo y suplantarla.
 - [ ] Confirmar que la dirección de Fusagasugá es la de notificación judicial que figura en la cámara de comercio.
 
 Datos que conviene agregar (no son obligatorios en el sitio): número de matrícula profesional del ingeniero, matrícula mercantil y horario de atención.
 
 ## Obligaciones fuera del sitio
 
-- [ ] Inscribir el sitio web en el registro mercantil (Ley 633 de 2000, art. 91).
+- [ ] Preguntar en la cámara de comercio si el sitio debe inscribirse (Ley 633 de 2000, art. 91). Según Supersociedades, los sitios solo informativos no están obligados. Si se empieza a vender o cobrar en línea, sí.
+- [ ] Llevar un registro de PQR con número de radicado, fecha y hora (Ley 1480 de 2011, art. 50, modificado por la Ley 2439 de 2024).
+- [ ] Tener un manual interno de datos personales y reportar a la SIC los incidentes de seguridad en 15 días hábiles.
 - [ ] Registro Nacional de Bases de Datos ante la SIC, solo si los activos totales superan 100.000 UVT (Decreto 090 de 2018).
 - [ ] Guardar los mensajes de WhatsApp donde el cliente autoriza el tratamiento de sus datos: son la prueba de la autorización.
 - [ ] Poner el enlace a la política de datos en el mensaje de bienvenida de WhatsApp Business.
