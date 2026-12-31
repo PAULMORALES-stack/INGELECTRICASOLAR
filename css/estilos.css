@@ -92,15 +92,16 @@ p{margin:0}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column;min-width:0;overflow:hidden}
 .card .media{aspect-ratio:16/9;display:grid;place-items:center;color:#fff}
 .card .media img{display:block;width:100%;height:100%;object-fit:cover}
-.card .media svg{width:64px;height:64px;stroke-width:1.5}
 .card .cuerpo{padding:22px 26px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
 .card p{color:var(--ink-2);font-size:.9688rem}
 .card .tag{margin-top:auto;padding-top:8px;font:500 .75rem/1.4 var(--f-mono);color:var(--ink-2)}
-.ic.y{background:var(--sun);color:#0D2B5E}.ic.r{background:var(--red)}.ic.g{background:var(--leaf)}.ic.n{background:#0D2B5E}
-.combo{border-radius:var(--r);background:var(--navy);color:#fff;padding:26px 30px;display:flex;flex-direction:column;justify-content:center;gap:12px;min-width:0}
+.combo{border-radius:var(--r);background:var(--navy);color:#fff;display:grid;overflow:hidden;min-width:0}
+.combo img{display:block;width:100%;height:100%;aspect-ratio:16/9;object-fit:cover}
+.combo>div{padding:26px 30px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.nota-fotos{margin-top:18px;font-size:.875rem;color:var(--ink-2)}
 .combo strong{font:800 .8125rem/1.3 var(--f-display);color:var(--sun);text-transform:uppercase;letter-spacing:.08em}
 .combo p{color:#fff;font-size:clamp(1.0625rem,1.6vw,1.25rem);line-height:1.45;max-width:46ch}
-@media (min-width:980px){.combo{grid-column:span 2}}
+@media (min-width:980px){.combo{grid-column:span 2;grid-template-columns:1fr 1fr}.combo img{aspect-ratio:auto;min-height:0}}
 
 /* obras realizadas */
 .obras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}

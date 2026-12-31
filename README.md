@@ -43,21 +43,21 @@ Dominio propio: Settings → Pages → Custom domain. En el DNS del registrador,
 
 Límite conocido: GitHub Pages no permite cabeceras HTTP propias. La CSP va en una etiqueta `<meta>`, así que no hay protección contra incrustar el sitio en marcos de terceros (`frame-ancestors`) ni HSTS propio. Si hiciera falta, poner el dominio detrás de Cloudflare y definir allí las cabeceras.
 
-## Poner la foto de un servicio
+## Fotos de los servicios
 
-Cada tarjeta de servicio en `index.html` empieza con un bloque `media`. Las que aún no tienen foto muestran un ícono:
+La foto de "Conectado a la red" es de la empresa. Las demás son de referencia, de [Pexels](https://www.pexels.com/license/) (uso comercial gratis, sin crédito obligatorio):
 
-```html
-<div class="media ic g" aria-hidden="true"><svg ...></svg></div>
-```
+| Archivo en `img/` | Número de la foto en Pexels |
+|---|---|
+| `servicio-hibrido.webp` | 37929911 |
+| `servicio-respaldo.webp` | 26729557 |
+| `servicio-piscinas.webp` | 14024952 |
+| `servicio-bombeo.webp` | 32743214 |
+| `servicio-ingenieria.webp` | 17842832 |
+| `servicio-redes.webp` | 16244320 |
+| `casa-paneles.webp` | 12243093 |
 
-Para ponerle foto, guarde la imagen en `img/` (horizontal, 760 × 428 px, menos de 150 KB, sin datos de ubicación) y reemplace ese bloque por:
-
-```html
-<div class="media"><img src="img/servicio-piscinas.jpg" width="760" height="428" loading="lazy" alt="Qué se ve en la foto"></div>
-```
-
-Use solo fotos de trabajos de la empresa y con permiso del dueño del inmueble.
+Para cambiar una por una foto propia, reemplace el archivo con el mismo nombre (horizontal, 760 × 428 px, menos de 150 KB, sin datos de ubicación), ajuste el `alt` en `index.html` y la nota al final de la sección. Use fotos propias solo con permiso del dueño del inmueble, y no ponga fotos de referencia en "Obras realizadas".
 
 ## Probar la validación del formulario
 
