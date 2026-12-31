@@ -34,6 +34,9 @@ if (typeof document !== 'undefined') (function () {
     nav.addEventListener('click', function (ev) {
       if (ev.target.tagName === 'A') { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
     });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && nav.classList.contains('open')) { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
+    });
   }
 
   document.querySelectorAll('.copy').forEach(function (b) {

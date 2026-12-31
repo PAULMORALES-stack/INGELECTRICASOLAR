@@ -63,7 +63,7 @@ p{margin:0}
 .nav a:hover{color:#fff}
 .nav .btn{padding:10px 18px;min-height:44px;color:#fff}
 .menu-btn{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
-@media (max-width:1100px){
+@media (max-width:1180px){
   .menu-btn{display:inline-flex;align-items:center;justify-content:center}
   .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:var(--navy);padding:8px max(20px,env(safe-area-inset-right,0px)) 20px max(20px,env(safe-area-inset-left,0px));border-top:1px solid rgba(255,255,255,.08)}
   .nav.open{display:flex}
@@ -101,6 +101,13 @@ p{margin:0}
 .combo strong{font:800 .8125rem/1.3 var(--f-display);color:var(--sun);text-transform:uppercase;letter-spacing:.08em}
 .combo p{color:#fff;font-size:clamp(1.0625rem,1.6vw,1.25rem);line-height:1.45;max-width:46ch}
 @media (min-width:980px){.combo{grid-column:span 2}}
+
+/* obras realizadas */
+.obras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.obras figure{margin:0}
+.obras img{display:block;width:100%;height:auto;border-radius:var(--r)}
+.obras figcaption{margin-top:10px;color:var(--ink-2);font-size:.9375rem;line-height:1.45}
+@media (max-width:760px){.obras{grid-template-columns:minmax(0,1fr)}}
 
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s;border-top:2px solid var(--line)}
@@ -163,8 +170,9 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sun);box
 .ch{display:grid;grid-template-columns:24px 1fr;gap:14px}
 .ch svg{color:var(--sun);margin-top:3px}
 .ch b{display:block;font-size:1.0625rem}
+.ch a{display:inline-block;padding-block:4px;text-underline-offset:3px;overflow-wrap:anywhere}
 .ch span{color:var(--on-navy-2);font-size:.9375rem}
-.copy{background:none;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:6px;font:600 .75rem/1 var(--f-body);padding:6px 9px;margin-left:8px;cursor:pointer;vertical-align:middle}
+.copy{background:none;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:6px;font:600 .75rem/1 var(--f-body);min-height:44px;padding:6px 14px;margin-left:8px;cursor:pointer;vertical-align:middle}
 
 /* footer */
 footer{background:#081C3E;color:#B7C6DC;font-size:.875rem}
